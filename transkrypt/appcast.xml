@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>TransKrypt</title>
         <sparkle:bundleIdentifier>com.dadtaxidev.TransKrypt</sparkle:bundleIdentifier>
         <item>
+            <title>2026.19.0</title>
+            <pubDate>Sat, 19 Dec 2026 09:28:55 -0800</pubDate>
+            <link>https://dadtaxidev.com/transkrypt/</link>
+            <sparkle:version>2026.19.0</sparkle:version>
+            <sparkle:shortVersionString>2026.19.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**New**
+
+- Four more visualizers to show while you record: Aurora, Tunnel, Ink and Scope. Choose one in Settings > While recording, show. Plasma is still the usual one, and Ink follows light and dark mode.
+
+**Fixed**
+
+- A correction that couldn't be saved is saved with the next change, instead of being lost when you quit.
+- After you reopen the app, corrected words stay with the right speaker.
+- If a headset changes while a call recording is paused, the rest is recorded at the right speed.
+- A recording that fails as it starts now says so, and canceling right at the end of the countdown works.
+- Undo no longer takes away new speaker labels.
+- If the transcript changes while Correct Words or Rename Speaker is open, the wrong words or speaker aren't changed.
+- When another app hands over several files at once, deleting one no longer deletes the audio of the others.
+- If you undo deleting a folder, recordings you put back from Recently Deleted return to it.
+
+**If you have a version before 2026.16.0**
+
+- Once this version opens a library, versions before 2026.16.0 can't open it.
+]]></description>
+            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt-2026.19.0.dmg" length="346696080" type="application/octet-stream" sparkle:edSignature="mX34d7JxmMx+bY2kPerDNUQHCUygWA7pcNIzlhJOjWPtMoxG8uV2OAfTs25wGpey7l30jjjNGkmMjsDo4MCBCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt2026.19.0-2026.18.1.delta" sparkle:deltaFrom="2026.18.1" length="726802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6K1ZJFURrQytWi1F6RC98uhDUsHzY/9ddlYw2GRNkJOxeba0tL95Pqjs1bhYExoEM3sGDcSmQDzEc7MlRA6zAw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt2026.19.0-2026.18.0.delta" sparkle:deltaFrom="2026.18.0" length="731946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="STUFQ6q/TX6bgGKydfDUuO7dn4WCG6AYgs2Docv/FjEX2othqxboipuAWKfAv3JKJEqELS+ckENtp9TMLDEcDw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt2026.19.0-2026.17.0.delta" sparkle:deltaFrom="2026.17.0" length="988814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="62iulzseYkQgSA56iA0viXM0fEdDzkrhkonVL0nvQlEwxHffzQx6+YrppgSRpBRTbHs4DhRez6D9fTwFYfRxBA=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt2026.19.0-2026.16.1.delta" sparkle:deltaFrom="2026.16.1" length="1099826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oX1T0q28y1lwberssdRhsKvsX6ZmKJnCfsi7BbPZ+lQx6PMC2+5hvPzVlH8izCai22WSrrK8fEkn3XwrkyvsBw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.19.0/TransKrypt2026.19.0-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="1143786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GD41YQn2WLYQuLKWgQnI7Uu048rtxotn6xEicyfIVS+dXKimTiK5djQenaS+iFU6pIQgPs5Iqt3hnWhorLlgCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2026.18.1</title>
             <pubDate>Fri, 18 Dec 2026 22:09:55 -0800</pubDate>
             <link>https://dadtaxidev.com/transkrypt/</link>
@@ -64,41 +100,9 @@ The app makes mistakes in words and speakers. Listen to every quote before you u
                 <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.0/TransKrypt2026.18.0-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="1074182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FIV4sEsSI2L4ZOYoN53lq/RbOoXLWOR4icbIFvi9wgMCX342DBR/Jop9JKuu5V9a+nRWCKa85UWGG4Qbx7lQCA=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2026.17.0</title>
-            <pubDate>Fri, 18 Dec 2026 19:59:02 -0800</pubDate>
-            <link>https://dadtaxidev.com/transkrypt/</link>
-            <sparkle:version>2026.17.0</sparkle:version>
-            <sparkle:shortVersionString>2026.17.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**New**
-
-- Record a call: TransKrypt can record what your Mac plays together with your microphone. Hold down Record and choose Microphone and Mac Audio. Tell everyone on the call first, and wear headphones for the best transcript.
-- Choose which microphone to use, in the same menu.
-- Open audio and video files from the Finder: use Open With, or drag them to TransKrypt in the Dock.
-- Help > Report a Problem… writes us an email with the details we need.
-- Add Recordings now lists video files too.
-
-**Fixed**
-
-- If you unplug a microphone while recording, TransKrypt goes on with another one instead of stopping.
-
-**If you have a version before 2026.16.0**
-
-- Once this version opens a library, versions before 2026.16.0 can't open it.
-
-The app makes mistakes in words and speakers. Listen to every quote before you use it.
-]]></description>
-            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.17.0/TransKrypt-2026.17.0.dmg" length="346456483" type="application/octet-stream" sparkle:edSignature="dfnL49pKOfZzSoom61MahOIRm5AkIf+cizxgkwOPu//N705eveW8Q5EEML2NUQX0KJa5DojIgOufvLhhpmXLDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.17.0/TransKrypt2026.17.0-2026.16.1.delta" sparkle:deltaFrom="2026.16.1" length="527778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="F/2LqNy0dVMeWoQKse1LvLTL/rG1s58FpHAUJk0J2R0gZC+gwelqs4x3HvPLWOirMUPAPAjIUuRUcHhuMdPGBw=="/>
-                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.17.0/TransKrypt2026.17.0-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="569918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XGFKTOlKIOPbynXyHIo69PoUY5wx7LSvmSF+eDZs+N4gEdjyasc2ckYS/qEjCCl8kiBChKunDZNi1i5YIKQgBA=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +kNp6bWdw0t4nIDnN6//irH2M3bGhj2n+npJ43DFOFMsAV/MySVMa1mKazBYNQVsJvDj6elYJPJ3XNjgYOlIBQ==
-length: 9407
+edSignature: bI6oyRJbbJTdpTCWBpooQCAKbH7ozI9POd/C0GdR7Glkww3QEasZJOo1Wmwe81zgIbFCcCk1MTXEIm8XYicdDQ==
+length: 10999
 -->
