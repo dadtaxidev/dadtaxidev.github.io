@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TransKrypt</title>
+        <sparkle:bundleIdentifier>com.dadtaxidev.TransKrypt</sparkle:bundleIdentifier>
+        <item>
+            <title>2026.16.0</title>
+            <pubDate>Fri, 18 Dec 2026 17:24:23 -0800</pubDate>
+            <link>https://dadtaxidev.com/transkrypt/</link>
+            <sparkle:version>2026.16.0</sparkle:version>
+            <sparkle:shortVersionString>2026.16.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**New**
+
+- Updates: TransKrypt can now tell you about new versions and install them. It asks first. Choose TransKrypt > Check for Updates… at any time.
+- Recently Deleted: recordings you delete stay there for 30 days, with their quotes and notes. Undo works too. Delete Immediately… still deletes at once.
+- A warning when a recording sounds like a language TransKrypt can't transcribe.
+- Delete several recordings at once.
+
+**Before you update**
+
+- Once this version opens a library, earlier versions can't open it.
+
+The app makes mistakes in words and speakers. Listen to every quote before you use it.
+]]></description>
+            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.16.0/TransKrypt-2026.16.0.dmg" length="346398892" type="application/octet-stream" sparkle:edSignature="zmbCVqzvyB38kIRlaxpCJaM4igQ+hv8pF8vt6JnhGVg5XnpW55txZqcHMZKRCE14dp7csKnv5iQ23l2NNpW8Cw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: L4xj8PmBidIY4wv80VWWCJefpzVgnVzd65RwZi7NHxnGBXE4oFKKwr8x2qQzrnQRGKi/5Xph9C79fRleqX4ZBQ==
+length: 1997
+-->
