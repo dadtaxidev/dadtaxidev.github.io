@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>TransKrypt</title>
         <sparkle:bundleIdentifier>com.dadtaxidev.TransKrypt</sparkle:bundleIdentifier>
         <item>
+            <title>2026.18.1</title>
+            <pubDate>Fri, 18 Dec 2026 22:09:55 -0800</pubDate>
+            <link>https://dadtaxidev.com/transkrypt/</link>
+            <sparkle:version>2026.18.1</sparkle:version>
+            <sparkle:shortVersionString>2026.18.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**Changed**
+
+- The visualizer you see while recording now fills the window with glowing plasma that flows and changes color with the sound.
+
+If you'd rather see something calmer, choose Level Meter, Live Transcript or None in TransKrypt > Settings. With Reduce Motion turned on in System Settings, you see the level meter instead.
+
+**If you have a version before 2026.16.0**
+
+- Once this version opens a library, versions before 2026.16.0 can't open it.
+]]></description>
+            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.1/TransKrypt-2026.18.1.dmg" length="347155730" type="application/octet-stream" sparkle:edSignature="T9DBFztF5tblp90z8q5vScf7rcazrQix/8wYAj0NFQsWHx0XLcTYqXThYYd1l04S7wcbN/USVI46L6VJc/g2Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.1/TransKrypt2026.18.1-2026.18.0.delta" sparkle:deltaFrom="2026.18.0" length="283570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dRM7IqtkVtiQIo5vxezDxXrqsWQfSS94O8i+me5gNxbH0CQc1rv+h+fSFFAW5dZIFwQ/X0bRmwLfORMDTsh9Cw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.1/TransKrypt2026.18.1-2026.17.0.delta" sparkle:deltaFrom="2026.17.0" length="906830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5M6+7mWu/obpIL5MA9pzMzfGO6bowGZmjEwPnTMHSFlS15reZ2p8Rdnz1NCHQKBUUqVl9ntPprbYdSurObRMCw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.1/TransKrypt2026.18.1-2026.16.1.delta" sparkle:deltaFrom="2026.16.1" length="1038922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vPjuhMw0VtRlMXJE6Pppc5aXW3naaNukW1gK4ACFAbnFlLBHZSLtNXKDpchGwXlHHODzcpE6l1YByT5Wda2ODQ=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.1/TransKrypt2026.18.1-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="1076334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Nd5d2WTX+z2geMohMRh4wKKiH6ejrXHhssLIbQlyo5K7eoik2Ob3mTGMfdHs/avDZH+ccX+mXePWJozCNpAzDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2026.18.0</title>
             <pubDate>Fri, 18 Dec 2026 21:32:26 -0800</pubDate>
             <link>https://dadtaxidev.com/transkrypt/</link>
@@ -70,32 +96,9 @@ The app makes mistakes in words and speakers. Listen to every quote before you u
                 <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.17.0/TransKrypt2026.17.0-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="569918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XGFKTOlKIOPbynXyHIo69PoUY5wx7LSvmSF+eDZs+N4gEdjyasc2ckYS/qEjCCl8kiBChKunDZNi1i5YIKQgBA=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2026.16.1</title>
-            <pubDate>Fri, 18 Dec 2026 17:55:35 -0800</pubDate>
-            <link>https://dadtaxidev.com/transkrypt/</link>
-            <sparkle:version>2026.16.1</sparkle:version>
-            <sparkle:shortVersionString>2026.16.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**New**
-
-- The app icon now says TK.
-
-**If you have a version before 2026.16.0**
-
-- Once this version opens a library, versions before 2026.16.0 can't open it.
-
-The app makes mistakes in words and speakers. Listen to every quote before you use it.
-]]></description>
-            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.16.1/TransKrypt-2026.16.1.dmg" length="346427225" type="application/octet-stream" sparkle:edSignature="IRXaXPF5z3ZSyugJe8t/bTe2Q/KhbNmeR6NHFxAzSUlVGjZknh8AfN/k0DA1Dy0ARXt00FzWLVqdDaDT6xNVBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.16.1/TransKrypt2026.16.1-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="53050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ebHGl319HUmkoEQuoJablmCFGbkl8cjQ1z4UbhFHEWX9DZRY4mdVC1l+toYfZACgOHjzYgtzgNSnA1sKfYI7Aw=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bRzzQEbMjPqaRaMDTV07xwcd105OSl8qpoAcMjutDwqepZc+L+97EVYmClkVBILeiVNdRmkTZa27h/hr7VlHAQ==
-length: 7872
+edSignature: +kNp6bWdw0t4nIDnN6//irH2M3bGhj2n+npJ43DFOFMsAV/MySVMa1mKazBYNQVsJvDj6elYJPJ3XNjgYOlIBQ==
+length: 9407
 -->
