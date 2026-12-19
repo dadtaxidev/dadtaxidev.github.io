@@ -7,6 +7,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>TransKrypt</title>
         <sparkle:bundleIdentifier>com.dadtaxidev.TransKrypt</sparkle:bundleIdentifier>
         <item>
+            <title>2026.18.0</title>
+            <pubDate>Fri, 18 Dec 2026 21:32:26 -0800</pubDate>
+            <link>https://dadtaxidev.com/transkrypt/</link>
+            <sparkle:version>2026.18.0</sparkle:version>
+            <sparkle:shortVersionString>2026.18.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[**New**
+
+- See the words while you record: choose Live Transcript in TransKrypt > Settings. It's a preview; the finished transcript may differ.
+- In a call, what you say is labeled Me, and the other people are told apart by voice. Calls you recorded earlier don't change.
+- If you take a call without headphones, TransKrypt leaves most of the echo out of the transcript. Headphones still work best.
+- Save the sound of a quote, for radio or a podcast: select some words and choose Edit > Save Quote Audio…, or right-click a quote in Quotes.
+
+**Changed**
+
+- A call now takes about 90 MB an hour, twice as much as before, because both sides are kept apart.
+
+**If you have a version before 2026.16.0**
+
+- Once this version opens a library, versions before 2026.16.0 can't open it.
+
+The app makes mistakes in words and speakers. Listen to every quote before you use it.
+]]></description>
+            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.0/TransKrypt-2026.18.0.dmg" length="346537899" type="application/octet-stream" sparkle:edSignature="dtMb7ynB3UGTU8FlUv7nGSweh7mDQzI+o9nuBBLMIXmG42dxiijhlF2xxcTZSk3Ebmd93TFtGnk7dDc3ZIH1CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.0/TransKrypt2026.18.0-2026.17.0.delta" sparkle:deltaFrom="2026.17.0" length="920238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z1zDlPE2eWBH75z8aDRyNI6/3U3UJXSk7Ld7aC4fvzAcZrYzJjv2Z26OVqDaLqsNjafVUnZBmZ/7tJ0+8eqwAQ=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.0/TransKrypt2026.18.0-2026.16.1.delta" sparkle:deltaFrom="2026.16.1" length="1036722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AYr62ZxvCFxwq6l0iLOKEqYmcHvPPQb65EYU1mRGD6divLsVj2tyUNktaD+TWBIAQ8fViEFpCR1Q3OgeZ8uLBw=="/>
+                <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.18.0/TransKrypt2026.18.0-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="1074182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FIV4sEsSI2L4ZOYoN53lq/RbOoXLWOR4icbIFvi9wgMCX342DBR/Jop9JKuu5V9a+nRWCKa85UWGG4Qbx7lQCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2026.17.0</title>
             <pubDate>Fri, 18 Dec 2026 19:59:02 -0800</pubDate>
             <link>https://dadtaxidev.com/transkrypt/</link>
@@ -61,32 +93,9 @@ The app makes mistakes in words and speakers. Listen to every quote before you u
                 <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.16.1/TransKrypt2026.16.1-2026.16.0.delta" sparkle:deltaFrom="2026.16.0" length="53050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ebHGl319HUmkoEQuoJablmCFGbkl8cjQ1z4UbhFHEWX9DZRY4mdVC1l+toYfZACgOHjzYgtzgNSnA1sKfYI7Aw=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>2026.16.0</title>
-            <pubDate>Fri, 18 Dec 2026 17:24:23 -0800</pubDate>
-            <link>https://dadtaxidev.com/transkrypt/</link>
-            <sparkle:version>2026.16.0</sparkle:version>
-            <sparkle:shortVersionString>2026.16.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[**New**
-
-- Updates: TransKrypt can now tell you about new versions and install them. It asks first. Choose TransKrypt > Check for Updates… at any time.
-- Recently Deleted: recordings you delete stay there for 30 days, with their quotes and notes. Undo works too. Delete Immediately… still deletes at once.
-- A warning when a recording sounds like a language TransKrypt can't transcribe.
-- Delete several recordings at once.
-
-**Before you update**
-
-- Once this version opens a library, earlier versions can't open it.
-
-The app makes mistakes in words and speakers. Listen to every quote before you use it.
-]]></description>
-            <enclosure url="https://github.com/dadtaxidev/TransKrypt-releases/releases/download/v2026.16.0/TransKrypt-2026.16.0.dmg" length="346398892" type="application/octet-stream" sparkle:edSignature="zmbCVqzvyB38kIRlaxpCJaM4igQ+hv8pF8vt6JnhGVg5XnpW55txZqcHMZKRCE14dp7csKnv5iQ23l2NNpW8Cw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: N+mT8RsSkXRnZ41PxMkpzIAeZ6mYpTAI1m+KnX1Tdo0fykDs4DgUTTgi6RQleTQl2v2Vb3jRQyWL/f/Koyw6Bg==
-length: 6226
+edSignature: bRzzQEbMjPqaRaMDTV07xwcd105OSl8qpoAcMjutDwqepZc+L+97EVYmClkVBILeiVNdRmkTZa27h/hr7VlHAQ==
+length: 7872
 -->
